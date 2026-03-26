@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>SnippetManager</RootNamespace>
+    <AssemblyName>SnippetManager</AssemblyName>
+    <Platforms>AnyCPU</Platforms>
+    <!-- Embedded application manifest: DPI-awareness + Win11 compat GUIDs -->
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Sets the .exe file icon (shown in Explorer, taskbar, Alt+Tab) -->
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <!-- Suppress WinForms/WPF interop warning + nullable flow warning -->
+    <NoWarn>$(NoWarn);CA1416;CS8618</NoWarn>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>false</SelfContained>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      WPF-UI v3.x â€” Fluent/Win11 controls, Mica + Acrylic window backdrop,
+      FluentWindow, TitleBar, SymbolIcon, Card, CardAction, InfoBar, etc.
+      GitHub: https://github.com/lepoco/wpfui
+    -->
+    <PackageReference Include="WPF-UI" Version="3.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--
+      Include app.ico as a WPF pack:// resource so App.xaml.cs can load it
+      for the system tray icon via GetResourceStream("pack://application:,,,/app.ico").
+      The ApplicationIcon property above sets the .exe file icon separately.
+      Place app.ico in the same folder as SnippetManager.csproj before building.
+    -->
+    <Resource Include="app.ico" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "a2c1c1da-b801-41f4-83c3-8d4bd8df05e1",
+    "Title": "Email Greeting",
+    "Content": "Hi,\n\nThank you for reaching out. I hope this message finds you well.\n\nBest regards,",
+    "SortOrder": 0,
+    "CreatedAt": "2026-03-26T06:55:26.5961024-05:00",
+    "ModifiedAt": "2026-03-26T06:55:26.5976978-05:00",
+    "Preview": "Hi,"
+  },
+  {
+    "Id": "6a1660e1-47cd-42a4-8279-f80d13f05939",
+    "Title": "Meeting Request",
+    "Content": "Could we schedule a brief meeting to discuss this further? Please let me know your availability.",
+    "SortOrder": 1,
+    "CreatedAt": "2026-03-26T06:55:26.5978103-05:00",
+    "ModifiedAt": "2026-03-26T06:55:26.5978113-05:00",
+    "Preview": "Could we schedule a brief meeting to discuss this further? Please let me know your availability."
+  },
+  {
+    "Id": "461e1bcd-3df7-4385-a22d-d5cabd194a07",
+    "Title": "Thank You",
+    "Content": "Thank you for your time and consideration. I really appreciate your prompt response.",
+    "SortOrder": 2,
+    "CreatedAt": "2026-03-26T06:55:26.5978117-05:00",
+    "ModifiedAt": "2026-03-26T06:55:26.5978118-05:00",
+    "Preview": "Thank you for your time and consideration. I really appreciate your prompt response."
+  },
+  {
+    "Id": "9b4fc55d-7291-4262-93ce-1edd44783755",
+    "Title": "Follow-Up",
+    "Content": "I wanted to follow up on my previous message. Please let me know if you have any questions.",
+    "SortOrder": 3,
+    "CreatedAt": "2026-03-26T06:55:26.597812-05:00",
+    "ModifiedAt": "2026-03-26T06:55:26.5978121-05:00",
+    "Preview": "I wanted to follow up on my previous message. Please let me know if you have any questions."
+  },
+  {
+    "Id": "d8bef694-ba53-4b48-9bfa-b00990bfc3c3",
+    "Title": "Out of Office",
+    "Content": "I am currently out of the office and will return on [DATE]. For urgent matters please contact [NAME] at [EMAIL].",
+    "SortOrder": 4,
+    "CreatedAt": "2026-03-26T06:55:26.5978129-05:00",
+    "ModifiedAt": "2026-03-26T06:55:26.597813-05:00",
+    "Preview": "I am currently out of the office and will return on [DATE]. For urgent matters please contact [NAME] at [EMAIL]."
+  }
+]
